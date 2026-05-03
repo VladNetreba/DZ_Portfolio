@@ -4,4 +4,5 @@
 
 netrebavladislav@yandex.ru
 
-![alt text](https://github.com/VladNetreba/DZ_Portfolio/blob/main/photo_2025-05-27_13-10-00.jpg)
+<img width="960" height="1280" alt="photo_2025-05-27_13-10-00" src="https://github.com/user-attachments/assets/80af65ef-ac09-4784-9ce9-7f95e44531da" />
+
