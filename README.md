@@ -4,4 +4,4 @@
 
 netrebavladislav@yandex.ru
 
-![alt text](photo_2025-05-27_13-10-00-1.jpg)
+![alt text](https://github.com/VladNetreba/DZ_Portfolio/blob/main/photo_2025-05-27_13-10-00.jpg)
